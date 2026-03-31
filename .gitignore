@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+.env
+
+# IDE/editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build/test
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Local runtime artifacts
+logs/
+.tmp/
